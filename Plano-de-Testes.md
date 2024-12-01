@@ -14,7 +14,6 @@ Os testes cobrem as seguintes funcionalidades:
 - Comportamento da aplicação ao ser fechada e reaberta.
 - Responsividade e interatividade da interface do usuário.
 
----
 
 ## 2. Casos de Teste
 
@@ -74,7 +73,6 @@ Os testes cobrem as seguintes funcionalidades:
 - **Resultado Esperado**:
   - Tarefas mantêm o estado salvo antes do fechamento.
 
----
 
 ## 3. Testes de Interface
 
@@ -102,7 +100,6 @@ Os testes cobrem as seguintes funcionalidades:
 3. **Testes de Aceitação**:
    - Simular o uso real da aplicação e verificar o cumprimento dos requisitos.
 
----
 
 ## 5. Critérios de Aceitação
 
