@@ -6,7 +6,6 @@ O projeto é uma aplicação desktop multiplataforma para gerenciamento de taref
 ### Objetivo
 Fornecer uma ferramenta funcional e leve que auxilie na organização diária de tarefas.
 
----
 
 # 2. Descritivo Funcional
 
@@ -26,7 +25,6 @@ A aplicação tem como objetivo principal gerenciar uma lista de tarefas pessoai
 2. As ações são processadas pelo frontend e persistidas localmente.
 3. O Electron gerencia a janela da aplicação e a comunicação com o sistema operacional.
 
----
 
 # 3. Estrutura do Projeto
 
@@ -43,7 +41,6 @@ A aplicação tem como objetivo principal gerenciar uma lista de tarefas pessoai
 #### Armazenamento Local:
 - Utiliza **LocalStorage** para salvar tarefas no dispositivo do usuário.
 
----
 
 # 4. Descrição dos Módulos
 
